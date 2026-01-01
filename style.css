@@ -1,0 +1,15 @@
+@media (min-width: 768px) {
+  .news-input {
+    width: 50%;
+  }
+}
+
+.navbar {
+  background-color: blue;
+}
+
+.navbar-toggler {
+  color: transparent;
+  border: none;
+
+}
